@@ -11,7 +11,7 @@ int helper(vector<int>&nums,int i, int prev,vector<vector<int>>&dp){
     return dp[i][prev+1]=max(take,notTake);
 }
     int lengthOfLIS(vector<int>& nums) {
-        vector<vector<int>>dp(nums.size()+1,vector<int>(1e4+1,-1));
+        vector<vector<int>>dp(nums.size()+1,vector<int>(nums.size()+1,-1));
         return helper(nums,0,-1,dp);
         
     }
