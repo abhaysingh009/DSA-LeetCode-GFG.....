@@ -8,25 +8,11 @@ public:
 
                 if(i>0 && s[i-1]=='f')
                     continue;
-
-                if(i==0){
-                    if(i+1<n && s[i+1]=='.')
-                        s[i+1]='f';
-                    else return -1;
-                    continue;
-                }
-
-                // if(i==n-1){
-                //     if(s[i-1]=='.')
-                //         s[i-1]='f';
-                //     else return -1;
-                //     continue;
-                // }
-
-                if(s[i+1]=='.'){
+                    
+                if(i+1<n and s[i+1]=='.'){
                     s[i+1]='f';
                 }
-                else if(s[i-1]=='.'){
+                else if(i-1>=0 and s[i-1]=='.'){
                     s[i-1]='f';
                 }
                 else {
