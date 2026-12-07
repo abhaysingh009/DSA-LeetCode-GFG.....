@@ -16,12 +16,12 @@ public:
                     continue;
                 }
 
-                if(i==n-1){
-                    if(s[i-1]=='.')
-                        s[i-1]='f';
-                    else return -1;
-                    continue;
-                }
+                // if(i==n-1){
+                //     if(s[i-1]=='.')
+                //         s[i-1]='f';
+                //     else return -1;
+                //     continue;
+                // }
 
                 if(s[i+1]=='.'){
                     s[i+1]='f';
